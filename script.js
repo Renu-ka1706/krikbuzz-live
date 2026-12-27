@@ -5,7 +5,7 @@ let balls = 0;
 async function loadLiveScore() {
     try {
         const response = await fetch(
-            "http://localhost:5000/api/matches/demo/balls"
+            "https://krikbuzz-backend-0n6a.onrender.com/api/matches/demo/balls"
         );
 
         const data = await response.json();
@@ -50,7 +50,7 @@ async function signup() {
     const password = document.getElementById("password").value;
 
     try {
-        const response = await fetch("http://localhost:5000/api/auth/signup", {
+        const response = await fetch("https://krikbuzz-backend-0n6a.onrender.com/api/auth/signup", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ name, email, password })
@@ -78,7 +78,7 @@ async function login() {
     const password = document.getElementById("password").value;
 
     try {
-        const response = await fetch("http://localhost:5000/api/auth/login", {
+        const response = await fetch("https://krikbuzz-backend-0n6a.onrender.com/api/auth/login", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ email, password })
@@ -109,7 +109,7 @@ async function sendMessage() {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/matches/demo/chat",
+            "https://krikbuzz-backend-0n6a.onrender.com/api/matches/demo/chat",
             {
                 method: "POST",
                 headers: {
@@ -144,7 +144,7 @@ async function askAI() {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/matches/demo/ask",
+            "https://krikbuzz-backend-0n6a.onrender.com/api/matches/demo/ask",
             {
                 method: "POST",
                 headers: {
@@ -166,7 +166,7 @@ async function askAI() {
 async function predict(team) {
     try {
         const response = await fetch(
-            "http://localhost:5000/api/matches/demo/predictions",
+            "https://krikbuzz-backend-0n6a.onrender.com/api/matches/demo/predictions",
             {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
