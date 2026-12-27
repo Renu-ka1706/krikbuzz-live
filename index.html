@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Krikbuzz Live</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 Krikbuzz Live</h1>
+        <p>Your Real-Time Cricket Centre</p>
+    </header>
+
+    <section class="auth">
+        <h2>Welcome, Cricket Fan!</h2>
+
+        <input id="name" placeholder="Your Name">
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+
+        <button onclick="signup()">Sign Up</button>
+        <button onclick="login()">Login</button>
+
+        <p id="authMessage"></p>
+        <p id="userInfo"></p>
+    </section>
+
+    <section class="score">
+        <h2>India vs Australia</h2>
+        <h1 id="runs">0/0</h1>
+        <p id="overs">Overs: 0.0</p>
+        <p id="rate">Run Rate: 0.00</p>
+    </section>
+
+    <section>
+        <h2>🔴 Live Commentary</h2>
+        <div id="commentary">Waiting for first ball...</div>
+    </section>
+
+    <section class="chat">
+    <h2>💬 Fan Chat</h2>
+    <div id="messages">No messages yet</div>
+    <input id="chatInput" placeholder="Type your message">
+    <button onclick="sendMessage()">Send</button>
+</section>
+
+<section class="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <table border="1" align="center">
+        <tr>
+            <th>Rank</th>
+            <th>Player</th>
+            <th>Points</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Rahul</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Virat</td>
+            <td>80</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Rohit</td>
+            <td>60</td>
+        </tr>
+    </table>
+</section>
+
+<section class="ai-assistant">
+    <h2>🤖 AI Match Assistant</h2>
+    <input id="question" placeholder="Ask about the match...">
+    <button onclick="askAI()">Ask AI</button>
+    <p id="aiAnswer">Your AI answer will appear here.</p>
+</section>
+
+<section class="prediction">
+    <h2>🔮 Match Prediction</h2>
+    <p>Who will win?</p>
+    <button onclick="predict('India')">India 🇮🇳</button>
+    <button onclick="predict('Australia')">Australia 🇦🇺</button>
+    <p id="predictionResult"></p>
+</section>
+    <script src="script.js"></script>
+
+</body>
+</html>
